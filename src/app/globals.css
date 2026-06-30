@@ -1,26 +1,99 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background-page: #f8f7f4;
+  --background-card: #ffffff;
+  --background-asset-list: #f8f7f4;
+  --ghost-hover: rgba(109, 109, 109, 0.1);
+
+  --brand-sun-300: #ffd64a;
+  --brand-sun-light: #ffed8c;
+
+  --text-primary: #3d3d3d;
+  --text-heading: #1f2124;
+  --text-secondary: #808080;
+  --text-info: #2e75b8;
+  --text-link: #2961c7;
+  --text-label: #9ea1a6;
+  --text-label-muted: #8c8f94;
+  --text-body: #2e3036;
+  --text-metadata: #3d4045;
+  --text-danger: #d92d20;
+
+  --border-default: #d1d1d1;
+  --border-card: #e0e3e8;
+  --border-divider: #edf0f2;
+  --border-sidebar: #d1d1d1;
+  --border-separator: #e8ebf2;
+
+  --badge-info: #e5edf9;
+
+  --status-new-bg: #fff4c6;
+  --status-new-text: #f9a107;
+  --status-progress-bg: #fdebd7;
+  --status-progress-text: #ef7834;
+  --status-sla-bg: #ffe0e1;
+  --status-sla-text: #fd363c;
+  --status-success-bg: #defae6;
+  --status-success-text: #2eb956;
+
+  /* Timeline — Figma Ticket Detail node 27005:15166 */
+  --timeline-completed: #33b266;
+  --timeline-current: #f9a107;
+  --timeline-connector: #e0e3e8;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  --color-background-page: var(--background-page);
+  --color-background-card: var(--background-card);
+  --color-background-asset-list: var(--background-asset-list);
+  --color-ghost-hover: var(--ghost-hover);
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-brand-sun-300: var(--brand-sun-300);
+  --color-brand-sun-light: var(--brand-sun-light);
+
+  --color-text-primary: var(--text-primary);
+  --color-text-heading: var(--text-heading);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-info: var(--text-info);
+  --color-text-link: var(--text-link);
+  --color-text-label: var(--text-label);
+  --color-text-label-muted: var(--text-label-muted);
+  --color-text-body: var(--text-body);
+  --color-text-metadata: var(--text-metadata);
+  --color-text-danger: var(--text-danger);
+
+  --color-border-default: var(--border-default);
+  --color-border-card: var(--border-card);
+  --color-border-divider: var(--border-divider);
+  --color-border-sidebar: var(--border-sidebar);
+  --color-border-separator: var(--border-separator);
+
+  --color-badge-info: var(--badge-info);
+
+  --color-status-new-bg: var(--status-new-bg);
+  --color-status-new-text: var(--status-new-text);
+  --color-status-progress-bg: var(--status-progress-bg);
+  --color-status-progress-text: var(--status-progress-text);
+  --color-status-sla-bg: var(--status-sla-bg);
+  --color-status-sla-text: var(--status-sla-text);
+  --color-status-success-bg: var(--status-success-bg);
+  --color-status-success-text: var(--status-success-text);
+
+  --color-timeline-completed: var(--timeline-completed);
+  --color-timeline-current: var(--timeline-current);
+  --color-timeline-connector: var(--timeline-connector);
+
+  --font-display: var(--font-lora);
+  --font-body: var(--font-inter);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--background-page);
+  color: var(--text-primary);
+  font-family: var(--font-inter), system-ui, sans-serif;
+}
+
+.font-display {
+  font-family: var(--font-lora), Georgia, serif;
 }
